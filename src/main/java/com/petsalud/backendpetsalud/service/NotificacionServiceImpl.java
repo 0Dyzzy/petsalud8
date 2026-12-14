@@ -39,6 +39,11 @@ public class NotificacionServiceImpl implements NotificacionService {
     }
 
     @Override
+    public List<Notificacion> listarTodasLasNotificaciones() {
+        return notificacionRepository.findAll();
+    }
+
+    @Override
     public List<Notificacion> listarNotificacionesPorUsuario(Long usuarioId) {
         return notificacionRepository.findByUsuarioId(usuarioId);
     }

@@ -38,6 +38,11 @@ public class RecompensaServiceImpl implements RecompensaService {
     }
 
     @Override
+    public List<Recompensa> listarTodasLasRecompensas() {
+        return recompensaRepository.findAll();
+    }
+
+    @Override
     public List<Recompensa> listarRecompensasPorUsuario(Long usuarioId) {
         return recompensaRepository.findByUsuarioId(usuarioId);
     }

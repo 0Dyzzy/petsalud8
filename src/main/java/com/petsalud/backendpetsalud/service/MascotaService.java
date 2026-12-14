@@ -10,5 +10,6 @@ public interface MascotaService {
     Optional<Mascota> obtenerMascotaPorId(Long id);
     Mascota actualizarMascota(Long id, Mascota mascotaActualizada);
     void eliminarMascota(Long id);
+    List<Mascota> listarTodasLasMascotas();
     List<Mascota> listarMascotasPorPropietario(Long propietarioId);
 }

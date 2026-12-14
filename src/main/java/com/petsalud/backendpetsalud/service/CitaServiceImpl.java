@@ -53,6 +53,11 @@ public class CitaServiceImpl implements CitaService {
     }
 
     @Override
+    public List<Cita> listarTodasLasCitas() {
+        return citaRepository.findAll();
+    }
+
+    @Override
     public Cita actualizarEstadoCita(Long id, String nuevoEstado) {
         return citaRepository.findById(id).map(cita -> {
             cita.setEstado(nuevoEstado);
